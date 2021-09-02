@@ -1,4 +1,4 @@
-## Change the destination of a shortcut
+## Delete a shortcut
 method: `PUT` <br>
 route: `/<shortcut>` <br>
 parameters:
